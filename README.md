@@ -104,7 +104,7 @@ Execute the main script to query the RAG pipeline:
 ```bash
 python main.py
 ```
-This queries the pipeline with `"what is FIFA world cup"` and prints the generated answer. To modify the query, edit the `query` variable in [`main.py`](file:///Users/deepmishra/vscode/production%20RAG/main.py).
+This queries the pipeline with `"what is FIFA world cup"` and prints the generated answer. To modify the query, edit the `query` variable in [`main.py`](./main.py).
 
 ---
 
